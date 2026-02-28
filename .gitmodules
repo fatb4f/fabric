@@ -1,0 +1,9 @@
+[submodule "modules/spawn"]
+	path = modules/spawn
+	url = https://github.com/fatb4f/spawn
+[submodule "modules/mesh"]
+	path = modules/mesh
+	url = https://github.com/fatb4f/mesh
+[submodule "modules/fabric-docs"]
+	path = modules/fabric-docs
+	url = https://github.com/fatb4f/fabric-docs
